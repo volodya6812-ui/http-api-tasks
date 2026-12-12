@@ -15,7 +15,7 @@ let comments = [
   {
     id: 3,
     user_id: 12,
-    text: "Edit me!",
+    text: "I got it!",
   },
 ];
 
